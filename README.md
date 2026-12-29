@@ -1,7 +1,7 @@
 <img src="assets/brain-storm.svg" width="100%" alt="A tiny brain-bot codes through a thunderstorm until the computer explodes">
 
 <p align="center">
-  Cadet at <b>@42Istanbul</b> · MIS <b>@Istinye</b> · AI Engineering Intern <b>@Alpacotech</b><br>
+  Cadet at <b>@42Istanbul</b> · MIS <b>@Istinye</b> · Junior Developer <b>@Alpacotech</b><br>
   <sub>Builds in all weather.</sub>
 </p>
 
@@ -22,9 +22,5 @@
 - **Backend.** From raw sockets up to FastAPI: API design, PostgreSQL and Redis, and keeping concurrent requests correct under load.
 - **Infrastructure.** Docker, CI with GitHub Actions, and deploying things that stay up.
 -->
-<img src="assets/keys.svg" width="100%" alt="C, C++, Python, TypeScript, JavaScript, Shell, R, HTML, CSS, Docker, Make, Git">
-
-<img src="https://raw.githubusercontent.com/msgenan/msgenan/output/contrib-storm.svg" width="100%" alt="Contribution calendar for the last year, struck by a small storm">
-
 <img src="assets/morning.svg" width="100%" alt="The morning after: the brain-bot sleeps on the keyboard next to a new CRT">
 
